@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paywall Sans: the font that charges by the word</title>
+  <meta name="description" content="Paywall Sans is an OpenType font that counts your words. Six are free, two fade out, and the ninth is a subscribe button. The counter runs inside the font file.">
+  <meta property="og:title" content="Paywall Sans: the font that charges by the word">
+  <meta property="og:description" content="Six words are free, two fade out, and the ninth is a subscribe button. It all happens inside a 40 KB font file.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#FAF8F4">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./PaywallSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&amp;display=swap">
+  <link rel="stylesheet" href="./style.css">
+  <noscript><style>
+    .pw { font-size: 3.1cqi !important; min-height: 0 !important; }
+    .hero-head { font-size: min(2.7vw, 2.3rem) !important; }
+    .needs-js { display: none !important; }
+  </style></noscript>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the front page</a>
+
+  <div class="bar">
+    <div class="bar-in">
+      <a class="bar-name" href="#top">Paywall Sans</a>
+      <nav aria-label="Sections">
+        <a href="#playground">Playground</a>
+        <a href="#dispatches">Dispatches</a>
+        <a href="#how">How it works</a>
+        <a href="#download">Download</a>
+      </nav>
+      <fieldset class="editions">
+        <legend class="vh">Edition</legend>
+        <label title="Paper Light"><input type="radio" name="edition" id="ed-paper" value="paper" checked><i class="sw sw-paper"></i><span>Paper Light</span></label>
+        <label title="Night Edition"><input type="radio" name="edition" id="ed-night" value="night"><i class="sw sw-night"></i><span>Night Edition</span></label>
+        <label title="FT Salmon"><input type="radio" name="edition" id="ed-salmon" value="salmon"><i class="sw sw-salmon"></i><span>FT Salmon</span></label>
+      </fieldset>
+      <label class="sub">
+        <input type="checkbox" role="switch" id="sub">
+        <svg viewBox="0 0 20 24" aria-hidden="true"><path class="shackle" d="M5 11V7a5 5 0 0 1 10 0v4"/><rect x="1.5" y="10.5" width="17" height="12" rx="2"/></svg>
+        <span>Subscriber Mode <span class="price">($0.00/mo)</span></span>
+        <i class="track"></i>
+      </label>
+    </div>
+  </div>
+
+  <header class="mast" id="top">
+    <p class="nameplate">The Paywall Sans</p>
+    <p class="dateline"><span>VOL. I</span><b>·</b><span>40 KB WOFF2</span><b>·</b><span>21 GSUB LOOKUPS</span><b>·</b><span>ZERO JAVASCRIPT</span></p>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-label="Front page">
+      <h1 class="pw hero-head">The secret to happiness, according to every billionaire: a billion dollars.</h1>
+      <div class="hero-row">
+        <div class="hero-sub">
+          <p class="pw">We asked forty of them for practical advice and thirty-nine suggested buying a second house. The last one asked who let us onto the boat.</p>
+          <p class="hint">Highlight &amp; copy-paste any paywalled line, or toggle Subscriber Mode above, to read the rest.</p>
+        </div>
+        <div class="stand">
+          <p>Paywall Sans is a font that counts your words. Six are free, two fade out, and the ninth turns into a subscribe button. The counting happens inside the font file.</p>
+          <p class="acts"><a class="btn" href="#playground">Paywall your own headline</a> <a class="link" href="#download">Download the font</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="play" id="playground" aria-labelledby="play-h">
+      <div class="head">
+        <h2 id="play-h">Submit your scoop</h2>
+        <p>Type a hot take. You get eight words before the font asks for money.</p>
+      </div>
+      <p class="nojs-note">The editor needs JavaScript for its buttons. The paywalls on the rest of this page do not.</p>
+      <div class="desk needs-js">
+        <div class="presets" role="group" aria-label="Start from a preset">
+          <button type="button" data-preset="scoop">Breaking News Scoop</button>
+          <button type="button" data-preset="founder">Founder Secret</button>
+          <button type="button" data-preset="recipe">Recipe Blog</button>
+          <button type="button" data-preset="love">Love Letter</button>
+          <button type="button" data-preset="layoff">Tech Layoff Memo</button>
+        </div>
+        <div class="editor">
+          <label for="story">Your story <span id="count" class="count"></span></label>
+          <textarea id="story" rows="2" spellcheck="false" autocomplete="off" placeholder="Type nine words and see what happens"></textarea>
+        </div>
+        <div class="panel">
+          <fieldset>
+            <legend>Paywall mode</legend>
+            <label><input type="radio" name="mode" value="standard" checked><span>Standard <small>8 words</small></span></label>
+            <label><input type="radio" name="mode" value="strict"><span>Strict <small>4 words, ss01</small></span></label>
+            <label><input type="radio" name="mode" value="fade"><span>Fade Only <small>ss02</small></span></label>
+            <label><input type="radio" name="mode" value="unlocked"><span>Unlocked <small>calt 0</small></span></label>
+          </fieldset>
+          <fieldset>
+            <legend>Palette</legend>
+            <label><input type="radio" name="palette" value="paper" checked><i class="sw sw-paper"></i><span>Paper Light</span></label>
+            <label><input type="radio" name="palette" value="night"><i class="sw sw-night"></i><span>Night</span></label>
+            <label><input type="radio" name="palette" value="salmon"><i class="sw sw-salmon"></i><span>FT Salmon</span></label>
+          </fieldset>
+          <div class="size">
+            <label for="size">Font size</label><output id="size-out" for="size">36px</output>
+            <input type="range" id="size" min="18" max="52" value="36">
+          </div>
+          <button type="button" class="btn" id="copy-full">Copy Full Text (Bypass Paywall!)</button>
+        </div>
+        <figure class="clip-wrap">
+          <div class="clip" id="clip"></div>
+          <figcaption>As printed. The font does the paywalling here and in the box above. This page's script only decides where the printed lines break and counts words for the label.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="disp" id="dispatches" aria-labelledby="disp-h">
+      <div class="head">
+        <h2 id="disp-h">Today's Exclusive Dispatches</h2>
+        <p>Every story below is complete. You just can't see it yet.</p>
+      </div>
+      <div class="grid">
+        <article class="lead">
+          <h3 class="pw">Area start-up raises forty million dollars to solve a problem it caused in March.</h3>
+          <p class="pw">Investors described the founder as a visionary because nobody in the room could say what the company does, and by then it was too late to ask.</p>
+          <p class="by">From our business desk, which is also for sale</p>
+        </article>
+        <article>
+          <h3 class="pw">Doctors finally reveal how much coffee is too much, then ask for another cup.</h3>
+          <p class="pw">The safe limit, according to a new study, is one cup fewer than whatever you have already had today.</p>
+          <p class="by">Health</p>
+        </article>
+        <article>
+          <h3 class="pw">Couple saves for a house by skipping brunch, can now afford a very nice brunch.</h3>
+          <p class="pw">After eleven years without avocado the pair have saved enough for a parking space, which was sold while they were reading the listing.</p>
+          <p class="by">Property</p>
+        </article>
+        <article>
+          <h3 class="pw">Scientists discover what your cat really thinks about you, and it is mostly about the other cat.</h3>
+          <p class="pw">The breakthrough came when the cat looked directly at the lead researcher and pushed a microscope off the bench.</p>
+          <p class="by">Science</p>
+        </article>
+        <article>
+          <h3 class="pw">Man who read one book about Stoicism is furious that nobody has asked him about it.</h3>
+          <p class="pw">Friends say he stayed perfectly calm for nearly four minutes before describing his morning routine to a waiter.</p>
+          <p class="by">Books</p>
+        </article>
+        <article class="wx">
+          <h3 class="pw">Tomorrow will be warm and sunny unless you have made plans.</h3>
+          <p class="pw">Take an umbrella if you are travelling through the north, the south, or any part of the middle.</p>
+          <p class="by">Weather</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="how" id="how" aria-labelledby="how-h">
+      <div class="head">
+        <h2 id="how-h">How a font learns to count to eight</h2>
+        <p>Fonts can swap one glyph for another depending on its neighbours. Paywall Sans chains 21 of those swaps so each letter inherits a word number from the letter before it.</p>
+      </div>
+      <div class="tapes" tabindex="0" role="region" aria-label="The same sentence in all four modes, with the state of each word">
+        <div class="tapes-in">
+          <div class="tape-row">
+            <h3>Standard</h3> <code>"calt" 1</code>
+            <p class="tape-note">Six words free, two fading, then the badge.</p>
+            <p class="tape-line" style='font-feature-settings:"calt" 1'>One two three four five six seven eight nine ten eleven</p>
+            <ol class="ticks" aria-hidden="true"><li style="--x:0.00;--w:1.88">w0</li><li style="--x:2.13;--w:1.78">w1</li><li style="--x:4.16;--w:2.47">w2</li><li style="--x:6.89;--w:1.92">w3</li><li style="--x:9.06;--w:1.74">w4</li><li style="--x:11.05;--w:1.35">w5</li><li style="--x:12.65;--w:2.76">fade1</li><li style="--x:15.65;--w:2.37">fade2</li><li style="--x:18.28;--w:8.91">paywall.badge</li><li style="--x:27.43;--w:4.59">redact.*</li></ol>
+          </div>
+          <div class="tape-row">
+            <h3>Strict</h3> <code>"calt" 1, "ss01" 1</code>
+            <p class="tape-note">ss01 sends word three straight to the first fade.</p>
+            <p class="tape-line" style='font-feature-settings:"calt" 1, "ss01" 1'>One two three four five six seven eight nine ten eleven</p>
+            <ol class="ticks" aria-hidden="true"><li style="--x:0.00;--w:1.88">w0</li><li style="--x:2.13;--w:1.78">w1</li><li style="--x:4.16;--w:2.47">fade1</li><li style="--x:6.89;--w:1.92">fade2</li><li style="--x:9.06;--w:8.91">paywall.badge</li><li style="--x:18.22;--w:13.51">redact.*</li></ol>
+          </div>
+          <div class="tape-row">
+            <h3>Fade only</h3> <code>"calt" 1, "ss02" 1</code>
+            <p class="tape-note">ss02 swaps the badge trigger for a plain bar.</p>
+            <p class="tape-line" style='font-feature-settings:"calt" 1, "ss02" 1'>One two three four five six seven eight nine ten eleven</p>
+            <ol class="ticks" aria-hidden="true"><li style="--x:0.00;--w:1.88">w0</li><li style="--x:2.13;--w:1.78">w1</li><li style="--x:4.16;--w:2.47">w2</li><li style="--x:6.89;--w:1.92">w3</li><li style="--x:9.06;--w:1.74">w4</li><li style="--x:11.05;--w:1.35">w5</li><li style="--x:12.65;--w:2.76">fade1</li><li style="--x:15.65;--w:2.37">fade2</li><li style="--x:18.28;--w:6.63">redact.*</li></ol>
+          </div>
+          <div class="tape-row">
+            <h3>Unlocked</h3> <code>"calt" 0</code>
+            <p class="tape-note">The counter never runs, so nothing is hidden.</p>
+            <p class="tape-line" style='font-feature-settings:"calt" 0'>One two three four five six seven eight nine ten eleven</p>
+          </div>
+        </div>
+      </div>
+      <div class="how-row">
+        <table>
+          <caption>The 21 lookups, in the order the shaper runs them</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col">Lookup</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td><code>seed_line</code></td><td>Finds the first letter of the line and marks it as word one, <code>w0</code>.</td></tr>
+            <tr><td>2 to 14</td><td><code>prop_w0</code> to <code>space_to_fade1</code></td><td>Copies the word number along each word, and adds one at every space, through <code>w5</code>.</td></tr>
+            <tr class="hook"><td>6</td><td><code>strict_cut</code></td><td>Runs only with <code>ss01</code>. Jumps from word two to the first fade.</td></tr>
+            <tr><td>15 to 18</td><td><code>prop_fade1</code> to <code>space_to_paywall</code></td><td>Swaps words seven and eight for copies coloured at 58% and 28% opacity.</td></tr>
+            <tr class="hook"><td>19</td><td><code>fade_only</code></td><td>Runs only with <code>ss02</code>. Turns the badge trigger into a plain bar trigger.</td></tr>
+            <tr><td>20</td><td><code>enter_paywall</code></td><td>Replaces the first letter of word nine with <code>paywall.badge</code>.</td></tr>
+            <tr><td>21</td><td><code>prop_redact</code></td><td>Replaces every letter after that with a <code>redact.*</code> bar, in one of three widths.</td></tr>
+          </tbody>
+        </table>
+        <div class="notes">
+          <h3>Why it needs no JavaScript</h3>
+          <p>The text shaper in your browser already runs these rules on every line of text it draws. The badge is one glyph made of four coloured layers (<code>COLRv0</code>), and its colours come from three palettes stored in the file (<code>CPAL</code> v1).</p>
+          <h3>Why Ctrl+C gets past it</h3>
+          <p>A font changes how letters are drawn. It never changes the letters. Copy, search and screen readers all get the original sentence, so please don't protect anything real with this.</p>
+          <h3>Where the count restarts</h3>
+          <p>Each paragraph starts again at word one. Chrome and WebKit, the engine behind Safari, also restart it whenever a line wraps, so a paywalled line has to stay on one line. On this page a small script cuts that one long line into column widths.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="get" id="download" aria-labelledby="get-h">
+      <div class="get-l">
+        <h2 id="get-h">Take a free copy</h2>
+        <p>The font that asks for $9.99 a month costs nothing.</p>
+        <ul class="files">
+          <li><a class="btn" href="./PaywallSans-Regular.woff2" download>Download WOFF2 <small>40 KB</small></a> For websites</li>
+          <li><a class="btn alt" href="./PaywallSans-Regular.ttf" download>Download TTF <small>150 KB</small></a> For desktop apps</li>
+        </ul>
+        <p><a class="link" href="./OFL.txt">Read the SIL Open Font License 1.1</a></p>
+      </div>
+      <div class="code">
+        <div class="code-top"><h3>Put it on your site</h3><button type="button" class="btn alt needs-js" id="copy-css">Copy CSS</button></div>
+        <pre tabindex="0"><code id="css">@font-face {
+  font-family: "Paywall Sans";
+  src: url("./PaywallSans-Regular.woff2") format("woff2"),
+       url("./PaywallSans-Regular.ttf") format("truetype");
+  font-display: block;
+}
+
+@font-palette-values --paper     { font-family: "Paywall Sans"; base-palette: 0; }
+@font-palette-values --night     { font-family: "Paywall Sans"; base-palette: 1; }
+@font-palette-values --editorial { font-family: "Paywall Sans"; base-palette: 2; }
+
+.paywall {
+  font-family: "Paywall Sans", sans-serif;
+  font-feature-settings: "calt" 1;
+  font-palette: --paper;
+  /* Chrome and WebKit (Safari) restart the count on every wrapped line,
+     so keep each paywalled sentence on one line. */
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+/* 4-word paywall */
+.paywall.strict    { font-feature-settings: "calt" 1, "ss01" 1; }
+/* No badge */
+.paywall.fade-only { font-feature-settings: "calt" 1, "ss02" 1; }
+/* Paid in full */
+.paywall.unlocked  { font-feature-settings: "calt" 0; white-space: normal; }</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Paywall Sans is derived from Geist by Vercel and released under the <a href="./OFL.txt">SIL Open Font License 1.1</a>.</p>
+    <p><a href="https://github.com/edeyow/paywall-sans">Source on GitHub</a></p>
+    <p class="fine">A parody. No subscription exists, and the badge can't take your money.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
