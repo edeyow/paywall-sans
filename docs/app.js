@@ -125,8 +125,13 @@
   // so the two stay in register while the edge moves.
   function matchUnder() {
     for (const p of $$(".tear-under [data-for]")) {
-      const top = $(p.dataset.for), text = textOf(p), rows = rowsOf.get(top);
-      p.replaceChildren(...(rows ?? [{ a: 0, b: text.length }]).map(({ a, b }) =>
+      const top = $(p.dataset.for), text = textOf(p), lines = [];
+      for (const { a, b } of rowsOf.get(top) ?? [{ a: 0, b: text.length }]) {
+        // On a phone the sheet on top can break a word right after the badge. Down here it stays whole.
+        if (lines.at(-1)?.b === a) lines.at(-1).b = b;
+        else lines.push({ a, b });
+      }
+      p.replaceChildren(...lines.map(({ a, b }) =>
         Object.assign(document.createElement("span"), { className: "line", textContent: text.slice(a, b) + " " })));
       if ($$(".line", p).some((l) => l.scrollWidth > p.clientWidth + 1)) p.textContent = text;
     }
