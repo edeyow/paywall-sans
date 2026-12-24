@@ -134,6 +134,7 @@
       p.replaceChildren(...lines.map(({ a, b }) =>
         Object.assign(document.createElement("span"), { className: "line", textContent: text.slice(a, b) + " " })));
       if ($$(".line", p).some((l) => l.scrollWidth > p.clientWidth + 1)) p.textContent = text;
+      p.style.minHeight = `${top.offsetHeight}px`; // a row less down here would pull up what follows
     }
   }
 
