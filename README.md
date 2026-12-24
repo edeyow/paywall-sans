@@ -37,7 +37,7 @@ The counter lives inside the font file. It only changes how the text is drawn, s
 | Standard | `"calt" 1` | 8, then the button |
 | Strict | `"calt" 1, "ss01" 1` | 4, then the button |
 | Fade only | `"calt" 1, "ss02" 1` | 8, no button |
-| Subscriber | `"calt" 0` | All of them |
+| Subscriber | `"calt" 0`, with `white-space: normal` | All of them |
 
 Every line starts again at word one. To set a whole column, keep each sentence on one line and cut that line into rows, as [`docs/app.js`](docs/app.js) does.
 
